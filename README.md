@@ -1,12 +1,14 @@
 # Dash for GMail
 
-Read, star and archive Gmail messages from a resizable home screen widget on Googlebook and Android. Add a widget for each inbox, or open Dash as a lightweight mail app. You can receive new mail alerts either way.
+**Missing Gmail notifications on your Googlebook?** When the installed Gmail web app (PWA) stays silent, Dash checks your connected inboxes and sends its own Android notifications for new unread mail. You can close the Gmail web app and keep working.
 
-**[APK releases](https://github.com/Rheithron/dash-for-gmail/releases)** · **[Report an issue](https://github.com/Rheithron/dash-for-gmail/issues)** · **[RHEITHRON](https://www.rheithron.eu/)**
+Put a resizable widget on your desktop to read, star and archive messages in place. Add a widget for each account or open Dash as a lightweight mail app. Alerts work even without a widget.
 
-## Downloads
+**[Download the latest APK](https://github.com/Rheithron/dash-for-gmail/releases/latest)** · [Report an issue](https://github.com/Rheithron/dash-for-gmail/issues) · [RHEITHRON](https://www.rheithron.eu/#projects/dash-for-gmail)
 
-Signed APKs and their SHA-256 checksums will appear on the Releases page. If the page is empty, the first public build is still in preparation. GitHub’s automatic source archives contain the presentation files only.
+## How alerts work
+
+Connect your account and allow notifications. The first sync is silent. After that, Dash requests an inbox check about every five minutes. These are periodic checks, so Android can delay alerts when your device is idle or offline. Use refresh to check now.
 
 ## Why I built Dash
 
@@ -16,12 +18,12 @@ I built Dash so I could glance at the desktop, read a message and archive it in 
 
 ## Getting started
 
-1. Install the APK from Releases on a device running Android 8 or later. Google Play services are needed to connect a Gmail account.
+1. On Android 8 or later, install the signed APK from [Releases](https://github.com/Rheithron/dash-for-gmail/releases/latest). Choose the file ending in `.apk`. A SHA-256 checksum is provided alongside it. Google Play services are needed to connect a Gmail account.
 2. Open Dash to explore sample messages. To use your own inbox, select the avatar, connect a Google account and allow notifications. During testing, live access is limited to authorized accounts.
 3. Open the home screen’s Widgets menu, add **Dash for GMail**, pick an account and choose **Save widget**. Resize the widget or add another one for a different account.
 4. Select a message to read it. You can star, archive, mark unread or move mail to Trash. Opening unread mail can mark it read.
 
-The first sync is silent. Dash requests inbox checks about every five minutes, even without a widget. Android may delay them when the device is idle or offline. Use refresh to check now.
+**Switching from a debug build?** Uninstall it first because the signing certificates differ. This clears your local settings, cached mail and widgets. Reconnect your accounts and add your widgets again after installation.
 
 ## Mail access and privacy
 
