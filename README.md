@@ -1,38 +1,51 @@
 # Dash for GMail
 
-**Missing Gmail notifications on your Googlebook?** When the installed Gmail web app (PWA) stays silent, Dash checks your connected inboxes and sends its own Android notifications for new unread mail. You can close the Gmail web app and keep working.
+**Get Gmail notifications on your Googlebook even when the Gmail web app stays silent.** Dash checks your inbox and sends Android notifications for new unread messages. You can close the Gmail web app and keep working.
 
-Put a resizable widget on your desktop to read, star and archive messages in place. Add a widget for each account or open Dash as a lightweight mail app. Alerts work even without a widget.
+Put a resizable widget on your desktop to read, star and archive messages in place. Add a widget for each account or open Dash as a lightweight Android app. Alerts work even without a widget.
 
-**[Download the latest APK](https://github.com/Rheithron/dash-for-gmail/releases/latest)** · [Report an issue](https://github.com/Rheithron/dash-for-gmail/issues) · [RHEITHRON](https://www.rheithron.eu/#projects/dash-for-gmail)
+**[Download v1.13.6 for Android](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-v1.13.6-b25.apk)** · [Release notes and checksum](https://github.com/Rheithron/dash-for-gmail/releases/tag/v1.13.6) · [Download the demo video (MP4, 1:43)](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-Demo.mp4)
 
-## How alerts work
+> **Gmail access is under review by Google.** Anyone can install the APK and explore the sample inbox. You may see a warning or be unable to connect your Google account while verification is pending.
 
-Connect your account and allow notifications. The first sync is silent. After that, Dash requests an inbox check about every five minutes. These are periodic checks, so Android can delay alerts when your device is idle or offline. Use refresh to check now.
+[![Dash widget showing a sample inbox, two starred messages and the next refresh countdown. Select to download the demo video.](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-widget.png)](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-Demo.mp4)
+
+The demo shows widget setup, reading and organizing messages, and a new mail alert. The wait for the background check is shortened.
 
 ## Why I built Dash
 
 On my Googlebook, I kept opening the full Gmail web app just to see if anything had arrived. I wasn't getting notifications from the installed web app, and I wanted to keep writing without switching windows to check my inbox.
 
-I built Dash so I could glance at the desktop, read a message and archive it in place. I can put a different inbox in each widget. When I want more room, I open Dash as an app and search the messages already loaded. Gmail handles composing and replying.
+I built Dash so I could glance at the desktop, read a message and archive it in place. When I want more room, I open the app to search messages already loaded. Gmail handles composing and replying.
 
 ## Getting started
 
-1. On Android 8 or later, install the signed APK from [Releases](https://github.com/Rheithron/dash-for-gmail/releases/latest). Choose the file ending in `.apk`. A SHA-256 checksum is provided alongside it. Google Play services are needed to connect a Gmail account.
-2. Open Dash to explore sample messages. To use your own inbox, select the avatar, connect a Google account and allow notifications. During testing, live access is limited to authorized accounts.
-3. Open the home screen’s Widgets menu, add **Dash for GMail**, pick an account and choose **Save widget**. Resize the widget or add another one for a different account.
-4. Select a message to read it. You can star, archive, mark unread or move mail to Trash. Opening unread mail can mark it read.
+1. Install the signed APK on Android 8 or later. Live Gmail access requires Google Play services.
+2. Open Dash to try sample mail. To connect an inbox, select the profile icon, choose your Google account, review the permissions and allow notifications.
+3. Open the home screen’s **Widgets** menu, add **Dash for GMail**, pick an account and choose **Save widget**. Drag the edges to resize it.
+4. Open a message to read it. You can star, archive, mark unread or move mail to Trash. Opening unread mail can mark it read.
 
-**Switching from a debug build?** Uninstall it first because the signing certificates differ. This clears your local settings, cached mail and widgets. Reconnect your accounts and add your widgets again after installation.
+**Updating from the public v1.12.0 release?** Install the new APK over it. If you have a debug build, uninstall it first because the signing certificates differ. Uninstalling clears local settings, cached mail and widgets.
+
+## Notifications and the countdown
+
+The first sync is silent. Dash then requests a check about every five minutes. Android can delay it, especially when the device is idle or offline. A negative countdown shows how long the check is overdue. Dash retries delayed checks. Tap Refresh to check immediately without resetting the automatic schedule.
+
+- **Mail arrives late?** Open Dash, select your profile and look under **Background sync** for the last automatic check, last manual refresh and next target.
+- **Popup but no sound?** On gbOS, check **Audio → Enable notification sounds**. In Dash, select your profile and account, then use **Test sound** under **Notifications**. Check **Account sound**, notification volume and Do Not Disturb if the alert stays silent.
 
 ## Mail access and privacy
 
-Dash uses the Gmail API directly. It requests `gmail.modify` to read messages and carry out mailbox actions. Recent mail is cached on your device. Disconnect an account in Dash to clear its local mail. You can also revoke access in your Google Account. Anyone who can see your desktop may see messages in your widget.
+Dash calls the Gmail API directly from your device. It requests `gmail.modify` so it can read mail and apply changes such as starring and archiving. Recent mail is cached on your device. Anyone who can see your desktop may see messages in your widget.
+
+Disconnect an account in Dash to clear its local mail. You can also [revoke access in your Google Account](https://myaccount.google.com/connections).
+
+[Project website](https://www.rheithron.eu/dash-for-gmail) · [Privacy policy](https://www.rheithron.eu/dash-for-gmail/privacy) · [Terms](https://www.rheithron.eu/dash-for-gmail/terms)
 
 ## Feedback
 
-When reporting a problem, include your device model, Android version, Dash version and the steps to reproduce it. Issues are public. Use sample messages in screenshots and leave out email addresses, private messages and credentials.
+[Report an issue](https://github.com/Rheithron/dash-for-gmail/issues) with your device model, Android version, Dash version and steps to reproduce the problem. Issues are public. Use sample messages in screenshots and leave out email addresses, private messages and credentials.
 
 ---
 
-The application source is private. Dash is an independent [RHEITHRON](https://www.rheithron.eu/#projects) project and is not affiliated with Google.
+The application source is private. Dash is an independent [RHEITHRON](https://www.rheithron.eu/) project and is not affiliated with Google.
