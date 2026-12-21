@@ -6,14 +6,14 @@ I built Dash while running gbOS on a Surface Book 3. Gmail’s installed web app
 
 > **Google is still reviewing Gmail access.** You can install Dash and explore the sample inbox. You may see a warning or be unable to connect a Google account while verification is pending.
 
-**[Download the free Android APK · v1.13.9](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.9/Dash-for-GMail-v1.13.9-b28.apk)** · [Release notes and checksum](https://github.com/Rheithron/dash-for-gmail/releases/tag/v1.13.9) · [Widget demo (MP4, 1:43)](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-Demo.mp4)
+**[Download the free Android APK · v1.13.10](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.10/Dash-for-GMail-v1.13.10-b29.apk)** · [Release notes and checksum](https://github.com/Rheithron/dash-for-gmail/releases/tag/v1.13.10) · [Widget demo (MP4, 1:43)](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-Demo.mp4)
 
 ## Four ways to use Dash
 
 - **Check mail in a lightweight Android app.** Open Dash instead of the full Gmail PWA to read messages, search mail already loaded, star a message or archive it. Gmail handles composing and replying.
-- **Put your inbox on the desktop.** Resize the widget or place two side by side for different accounts. Switch labels, read messages, star, archive, mark unread or move mail to Trash directly in the widget. A countdown shows when the next check is due.
+- **Put your inbox on the desktop.** Resize the widget or place two side by side for different accounts. Switch labels, read messages and open web links directly from the widget. You can also star, archive, mark unread or move messages to Trash. A countdown shows when the next check is due.
 - **Get notifications without a widget.** Connect an account, allow notifications and close Dash. Neither Dash nor the Gmail PWA needs to stay open. Each account can have its own notification sound and refresh interval.
-- **Open the conversation in Gmail.** Tap a notification to read the message in Dash, or choose **Open in Gmail** to open the conversation in the matching account. For a grouped alert, this opens the newest message shown. You can also use the envelope with an arrow in the widget reader or **More options → Open in Gmail** in the app.
+- **Open the conversation in Gmail.** Tap a notification to read the message in Dash, or choose **Open in Gmail** to open the conversation in the matching account. For a grouped alert, this opens the newest message shown. You can also use the red envelope in the widget reader or **More options → Open in Gmail** in the app.
 
 [![Dash widget showing a sample inbox, two starred messages and the next refresh countdown. Select to download the demo video.](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-widget.png)](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-Demo.mp4)
 
@@ -28,6 +28,12 @@ The v1.13.6 demo shows widget setup, reading and organizing messages, and a new 
 5. Open a message to read it. You can star, archive, mark unread or move mail to Trash. Opening unread mail can mark it read.
 
 **Updating from a previous public release?** Install the new APK over your existing version. If you have a debug build, uninstall it first because the signing certificates differ. Uninstalling clears local settings, cached mail and widgets.
+
+## Open web links in the widget
+
+Tap an underlined link in the widget reader to open it. Dash recognizes `https://`, `http://` and `www.` addresses. For linked text such as “View order”, Dash shows the destination domain beside the label. Check the domain before opening a link.
+
+If a link is missing from an older message after updating, refresh the widget to load the message again.
 
 ## Notifications and the countdown
 
