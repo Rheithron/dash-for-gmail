@@ -1,8 +1,10 @@
 # Dash for GMail
 
-**Get Gmail notifications on your Googlebook even when the Gmail web app stays silent.** Dash checks your inbox and sends Android notifications for new unread messages. You can close the Gmail web app and keep working.
+**Get Gmail notifications on your Googlebook without adding a widget or keeping Dash open.** Connect your Gmail account in Dash, allow notifications and close the app. Dash checks for new unread mail in the background, even when the Gmail web app (PWA) is closed.
 
-Put a resizable widget on your desktop to read, star and archive messages in place. Add a widget for each account or open Dash as a lightweight Android app. Alerts work even without a widget.
+If you prefer the Gmail PWA, keep using it to read and reply. Dash can handle just the alerts. The first sync is silent. After that, Dash checks about every five minutes, subject to Android scheduling delays.
+
+**Want your inbox on the desktop?** Add a resizable widget to read, star and archive messages in place. You can add a separate widget for each account or open Dash as a lightweight Android app.
 
 **[Download v1.13.6 for Android](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-v1.13.6-b25.apk)** · [Release notes and checksum](https://github.com/Rheithron/dash-for-gmail/releases/tag/v1.13.6) · [Download the demo video (MP4, 1:43)](https://github.com/Rheithron/dash-for-gmail/releases/download/v1.13.6/Dash-for-GMail-Demo.mp4)
 
@@ -22,14 +24,15 @@ I built Dash so I could glance at the desktop, read a message and archive it in 
 
 1. Install the signed APK on Android 8 or later. Live Gmail access requires Google Play services.
 2. Open Dash to try sample mail. To connect an inbox, select the profile icon, choose your Google account, review the permissions and allow notifications.
-3. Open the home screen’s **Widgets** menu, add **Dash for GMail**, pick an account and choose **Save widget**. Drag the edges to resize it.
-4. Open a message to read it. You can star, archive, mark unread or move mail to Trash. Opening unread mail can mark it read.
+3. **For notifications only, you’re done.** You can close Dash now.
+4. **Optional widget setup.** Open the home screen’s **Widgets** menu, add **Dash for GMail**, pick an account and choose **Save widget**. Drag the edges to resize it.
+5. Open a message to read it. You can star, archive, mark unread or move mail to Trash. Opening unread mail can mark it read.
 
 **Updating from the public v1.12.0 release?** Install the new APK over it. If you have a debug build, uninstall it first because the signing certificates differ. Uninstalling clears local settings, cached mail and widgets.
 
 ## Notifications and the countdown
 
-The first sync is silent. Dash then requests a check about every five minutes. Android can delay it, especially when the device is idle or offline. A negative countdown shows how long the check is overdue. Dash retries delayed checks. Tap Refresh to check immediately without resetting the automatic schedule.
+Each connected account has its own schedule. Removing a widget leaves background checks active. A negative countdown on the widget shows how long a check is overdue. Dash retries delayed checks. Tap Refresh to check immediately without resetting the automatic schedule.
 
 - **Mail arrives late?** Open Dash, select your profile and look under **Background sync** for the last automatic check, last manual refresh and next target.
 - **Popup but no sound?** On gbOS, check **Audio → Enable notification sounds**. In Dash, select your profile and account, then use **Test sound** under **Notifications**. Check **Account sound**, notification volume and Do Not Disturb if the alert stays silent.
